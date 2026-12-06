@@ -1,0 +1,16 @@
+# Upstream skill sources
+
+Skill folders retain their included license files. The repository-level
+notices for the copied sources are kept here.
+
+| Source | Notice |
+| --- | --- |
+| [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7) | [superpowers.txt](superpowers.txt) |
+| [mattpocock/skills](https://github.com/mattpocock/skills/tree/f72828b1963140a33111a18bb3c4c64ebac305bc) | [mattpocock-skills.txt](mattpocock-skills.txt) |
+| [ibelick/skills](https://github.com/ibelick/skills/tree/aa3806d9817883d1c9d7a0a31d14d22d2da06571) | [ibelick-skills.txt](ibelick-skills.txt) |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills/tree/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578) | [better-layout.txt](better-layout.txt) |
+| [millionco/react-doctor](https://github.com/millionco/react-doctor/tree/04648c5fbb38e45c3b8f252374ecaae65c241dac) | [react-doctor.txt](react-doctor.txt) |
+| [jackspace/claudeskillz](https://github.com/jackspace/claudeskillz/tree/fafc4690cff2a2420be1d0bd80a6d18c5091904a) | [brainstorming.txt](brainstorming.txt) |
+| [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) | Notices included in individual skill folders |
+| [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431) | Notice included with figma-implement-design |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/e23951b8cad2f4b1e7e176c5731127c1263fe86f) | [MIT declaration](https://github.com/vercel-labs/agent-skills/blob/e23951b8cad2f4b1e7e176c5731127c1263fe86f/README.md#license) |
