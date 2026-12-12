@@ -14,3 +14,4 @@ notices for the copied sources are kept here.
 | [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) | Notices included in individual skill folders |
 | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431) | Notice included with figma-implement-design |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/e23951b8cad2f4b1e7e176c5731127c1263fe86f) | [MIT declaration](https://github.com/vercel-labs/agent-skills/blob/e23951b8cad2f4b1e7e176c5731127c1263fe86f/README.md#license) |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51) | [janestreet-agent-skills.txt](janestreet-agent-skills.txt) |
