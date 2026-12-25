@@ -48,13 +48,14 @@ Required, in order, for any feature, redesign or behaviour change (not a bug fix
 2. `ralph`: task graph and execution of the approved brief.
 3. `review-and-ship`: review and validation before calling it done.
 
-These replace `brainstorming`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `using-superpowers`, `implement` and `implement-spec`. Use those only when I name them. For feature work they also replace other interview and planning skills unless I name one. Whatever a skill says, commit and push only when I ask, and never publish issues or comments unasked.
+These replace `brainstorming`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `using-superpowers`, `implement`, `implement-spec`, `implement-work` and `claude-review-loop`. Use those only when I name them. For feature work they also replace other interview and planning skills unless I name one. Whatever a skill says, commit and push only when I ask, and never publish issues or comments unasked.
 
 | When the work involves | Skills |
 | --- | --- |
 | A bug, failure or slowness | `systematic-debugging`, `diagnosing-bugs` |
 | Writing code and tests | `tdd`, `test-driven-development`, `verification-before-completion`, `using-git-worktrees`, `dispatching-parallel-agents` |
-| Review, PRs and branches | `code-review`, `adversarial-review`, `requesting-code-review`, `receiving-code-review`, `polish-pr`, `pr`, `finishing-a-development-branch` |
+| Review, PRs and branches | `code-review`, `adversarial-review`, `requesting-code-review`, `receiving-code-review`, `polish-pr`, `pr`, `pr-review`, `finishing-a-development-branch` |
+| Starting, resuming and publishing branches | `start-work`, `resume-work`, `creating-git-branches`, `creating-prs`, `manage-stacked-prs` |
 | Architecture and domain | `codebase-design`, `domain-modeling`, `improve-codebase-architecture` |
 | Stress-testing a plan, big or vague efforts | `grilling`, `grill-me`, `grill-with-docs`, `wayfinder`, `prototype` |
 | Specs, tickets and incoming issues | `to-spec`, `to-tickets`, `triage`, `to-questionnaire`, `setup-matt-pocock-skills` |
@@ -66,7 +67,7 @@ These replace `brainstorming`, `writing-plans`, `executing-plans`, `subagent-dri
 | Web testing, pages and search | `webapp-testing`, `landing-studio`, `fixing-metadata`, `seo-audit` |
 | Brand, naming, copy and art | `logo-design`, `rimlight`, `product-naming`, `copywriting`, `brand-guidelines`, `theme-factory`, `canvas-design`, `algorithmic-art`, `slack-gif-creator` |
 | Product images and video | `device-frames`, `photographing-software`, `filming-software`, `session-reels` |
-| Documents and files | `docx`, `pdf`, `pptx`, `xlsx`, `doc-coauthoring`, `internal-comms`, `research` |
+| Documents and files | `docx`, `pdf`, `pptx`, `xlsx`, `doc-coauthoring`, `internal-comms`, `write-engineering-one-pager`, `update-worklog`, `research` |
 | Claude, agents and skills | `claude-api`, `mcp-builder`, `web-artifacts-builder`, `writing-for-agents`, `writing-skills`, `find-skills`, `academy-guide`, `diagnosing-superpowers`, `discernment-nudge` |
 | Working with me | `handoff`, `retro`, `teach`, `socratic-tutor`, `wait-what`, `wizard`, `ask-matt`, `ask-emil` |
 
