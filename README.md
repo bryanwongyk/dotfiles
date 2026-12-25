@@ -27,18 +27,24 @@ Use each agent's user-level instructions file to load it.
 
 ## Shared agent skills
 
-The skill folders live in [.agents/skills](.agents/skills). On a new machine, run
-the commands for each agent you use from the dotfiles checkout.
+Every skill lives in [.agents/skills](.agents/skills), the only copy. Codex and Claude Code read it through symlinks, so never edit or install a skill directly in `~/.agents/skills` or `~/.claude/skills`. After adding one, list it in the skills table in [AGENTS.md](AGENTS.md), then link and check:
 
 ```sh
-mkdir -p "$HOME/.agents/skills"
+mkdir -p "$HOME/.agents/skills" "$HOME/.claude/skills"
 stow --dir .agents --target "$HOME/.agents/skills" skills
-
-mkdir -p "$HOME/.claude/skills"
 stow --dir .agents --target "$HOME/.claude/skills" skills
+./check-skills.sh
 ```
 
-The first pair exposes the skills to Codex and the second to Claude Code.
+### Skills reminder hook
+
+[hooks/skills-reminder.sh](hooks/skills-reminder.sh) tells the agent to check the skills table with every prompt, and names any skill that `check-skills.sh` finds unlinked or unlisted. Register it as a `UserPromptSubmit` command hook in both `~/.claude/settings.json` and `~/.codex/hooks.json`:
+
+```json
+{"hooks": {"UserPromptSubmit": [{"hooks": [{"type": "command", "command": "\"$HOME/work/dotfiles/hooks/skills-reminder.sh\""}]}]}}
+```
+
+Codex skips a new or changed hook until you trust it with `/hooks`.
 
 ### Identity design tools
 
