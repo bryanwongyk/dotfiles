@@ -40,6 +40,25 @@ stow --dir .agents --target "$HOME/.claude/skills" skills
 
 The first pair exposes the skills to Codex and the second to Claude Code.
 
+### Identity design tools
+
+Logo Design includes a reference library. See the [source and trademark notices](.agents/licenses/README.md) before using its examples.
+
+Rimlight requires a separate Mac executable. With Xcode installed, build the revision matching the shared skill. Stow manages the skill folders, so install only the executable and its resources.
+
+```sh
+(
+  set -e
+  workdir="$(mktemp -d)"
+  git clone https://github.com/mrxnn/rimlight.git "$workdir/rimlight"
+  cd "$workdir/rimlight"
+  git checkout --detach bd3f8524928cee7541672b646066e141c8f954b0
+  swift build -c release --product rimlight
+  .build/release/rimlight self-install --no-skill
+  "$HOME/.local/bin/rimlight" doctor --skills-dir "$HOME/.agents/skills"
+)
+```
+
 ## Additional installations
 - Jetbrains Mono Nerd Font (for nvim)
 - tmux tpm (package manager for tmux)

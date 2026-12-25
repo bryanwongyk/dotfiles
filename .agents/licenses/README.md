@@ -15,3 +15,5 @@ notices for the copied sources are kept here.
 | [openai/skills](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431) | Notice included with figma-implement-design |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/e23951b8cad2f4b1e7e176c5731127c1263fe86f) | [MIT declaration](https://github.com/vercel-labs/agent-skills/blob/e23951b8cad2f4b1e7e176c5731127c1263fe86f/README.md#license) |
 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51) | [janestreet-agent-skills.txt](janestreet-agent-skills.txt) |
+| [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/9e92d677c1c4b971c13f492d62d81a3de7d27442) | [MIT](logo-design.txt) and [reference logo exceptions](logo-design-trademarks.md) |
+| [mrxnn/rimlight](https://github.com/mrxnn/rimlight/tree/bd3f8524928cee7541672b646066e141c8f954b0) | [Apache 2.0](rimlight.txt) |
